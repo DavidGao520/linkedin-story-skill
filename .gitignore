@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Editor/OS noise
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python (in case helper scripts are added later)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build artifacts
+*.skill
