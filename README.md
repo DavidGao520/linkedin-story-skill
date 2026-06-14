@@ -100,7 +100,7 @@ something" story, not just the original one.
 
 ## Author
 
-Built by **David Gao (Yuan Gao)** — Informatics + CS @ University of Washington.
+Built by **David Gao (Yuan Gao)** — Informatics @ University of Washington.
 
 - LinkedIn: [in/yuan520gao](https://www.linkedin.com/in/yuan520gao/)
 
